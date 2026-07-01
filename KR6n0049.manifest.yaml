@@ -1,0 +1,152 @@
+canonical_identifier: bkk:krp/KR6n0049/v1
+canonical_location: https://kanripo.org/bkk/KR6n0049/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 成唯識論音響補遺
+  identifiers:
+    alt_id:
+    - X51n0826
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X51/X51n0826.xml
+    old_id: X51n0826
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0049_000.yaml, hash: 'sha256:fa18b18668d09dabde33516434ff96ccfcab47379fcc220fc045af1146629bee'}
+  - {seq: 1, filename: KR6n0049_001.yaml, hash: 'sha256:9cad9731eb4522e67f5f78bce55ba6a3154efbc8588f88a29d96de5a10c95251'}
+  - {seq: 2, filename: KR6n0049_002.yaml, hash: 'sha256:e8f6ee2a10157fa60de3f5335d7a710b89b60a325b371c1f96d8c3c79d52a5c9'}
+  - {seq: 3, filename: KR6n0049_003.yaml, hash: 'sha256:1d2a589404a9eea6ce81be760aad9d08aae4f05b560b1edc1fb15b4b71112a79'}
+  - {seq: 4, filename: KR6n0049_004.yaml, hash: 'sha256:716e3038de962411ba18dba0989637c8d6f65b9862b1b9afc18d6cbc19d2b805'}
+  - {seq: 5, filename: KR6n0049_005.yaml, hash: 'sha256:7e149fe58c83ab762393054b2edf809aefb26c212b7d671503552072f564addd'}
+  - {seq: 6, filename: KR6n0049_006.yaml, hash: 'sha256:7c3dc02a8933259795eced9d91eabb8d36577b12d099785a52ec59d87821d365'}
+  - {seq: 7, filename: KR6n0049_007.yaml, hash: 'sha256:9e639f493178b67044418daf8e1b0f728d088326f1987f8486989db5e82e4dee'}
+  - {seq: 8, filename: KR6n0049_008.yaml, hash: 'sha256:44eb760479b06d3d6993b9c33b3a6392bd1b92539a76d825e0ffa6a81c6b811c'}
+  - {seq: 9, filename: KR6n0049_009.yaml, hash: 'sha256:f8b6cc19e73917c37c61d02a6b216b4c314db248244b72b279fcb566930d0d94'}
+  - {seq: 10, filename: KR6n0049_010.yaml, hash: 'sha256:3e37a7abb3aabb239e91bf76bf4f05e89fb63acbb998aee3a2ef4c042ebb223c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0049_001.markers.yaml, hash: 'sha256:765c986f20f1e25400409aca5b0ac2fb845ef259b7ef67edc78da90d448ec798'}
+  - {seq: 2, role: markers, filename: assets/KR6n0049_002.markers.yaml, hash: 'sha256:2fe0ba09c2e9cf31476c87c55f006790e6062695cb33a78043e55736b176de26'}
+  - {seq: 3, role: markers, filename: assets/KR6n0049_003.markers.yaml, hash: 'sha256:a47f7ea68d43a1c887c07d5c64ccbdc40942d7b4487ed72a776392c63ccf6b83'}
+  - {seq: 4, role: markers, filename: assets/KR6n0049_004.markers.yaml, hash: 'sha256:64b08d8a543b2556ade1f41187d429928581d34b5542e28f17c58d975b9f44d4'}
+  - {seq: 5, role: markers, filename: assets/KR6n0049_005.markers.yaml, hash: 'sha256:14def64c2e7e1a9d794d00bed3ef73587ddd15e6c7e00ddbe79b6c93303947ba'}
+  - {seq: 6, role: markers, filename: assets/KR6n0049_006.markers.yaml, hash: 'sha256:12fc75b148c8e77eb08ff76f73fb39e90b910004cdd62870ca324c35f3f02014'}
+  - {seq: 7, role: markers, filename: assets/KR6n0049_007.markers.yaml, hash: 'sha256:dde73f67933e47383abef108fc76877227dad285e15087a93acf2321da79a9a1'}
+  - {seq: 8, role: markers, filename: assets/KR6n0049_008.markers.yaml, hash: 'sha256:55d3e91f01f5bd9cf314015f491dca7cc9cb6f2661a75f856058a349667a8868'}
+  - {seq: 9, role: markers, filename: assets/KR6n0049_009.markers.yaml, hash: 'sha256:07722cee40ab164e82bead25dfc4b5ca08ea8f1e19ec4cd5a794ad3fb74bbccb'}
+  - {seq: 10, role: markers, filename: assets/KR6n0049_010.markers.yaml, hash: 'sha256:ee58cda072f6399d5af83ac3ecd872016253fa7847332c546745ea7d0a8c57f7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0049_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 30584
+  label: '成唯識論音響補遺卷第一
+
+    〔龍省〕'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0049_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 32898
+  label: 成唯識論音響補遺卷第二〔龍省〕
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0049_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 23597
+  label: 成唯識論音響補遺卷第三〔龍躬〕
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0049_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 27589
+  label: 成唯識論音響補遺卷第四〔龍躬〕
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0049_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 25248
+  label: 成唯識論音響補遺卷第五〔龍躬〕
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0049_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 24571
+  label: 成唯識論音響補遺卷第六〔龍譏〕
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0049_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 35318
+  label: 成唯識論音響補遺卷第七〔龍譏〕
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0049_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 34071
+  label: 成唯識論音響補遺卷第八〔龍譏〕
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0049_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 30151
+  label: 成唯識論音響補遺卷第九〔龍誡〕
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0049_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 21442
+  label: 成唯識論音響補遺卷第十〔龍誡〕
+  type: juan
+  level: 1
+hash: sha256:69265b2008713831313cd7c6c3ebb70433752dabc0d20bb0b18349c60b5ee3f2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0049/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 成唯識論音響補遺
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X51/X51n0826.xml
+    old_id: X51n0826
+hash: sha256:fa18b18668d09dabde33516434ff96ccfcab47379fcc220fc045af1146629bee
